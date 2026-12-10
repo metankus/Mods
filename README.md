@@ -1,43 +1,30 @@
-# Mods
+# PC game mods by Kejczo
 
-Ultrawide fixes, difficulty changers and performance tweaks for PC games.
-Each folder holds the full source code of one mod and a README with
-installation steps. Ready-to-use downloads are on the
-[Releases](https://github.com/Kejczo/Mods/releases) page.
+Ultrawide fixes (21:9 / 32:9), a difficulty mod and performance fixes for PC
+games. Each mod has its own repository with the source code, a README with
+installation steps and a download on its Releases page.
 
-| Game | Mod | Version | Engine | Download |
-|---|---|---|---|---|
-| Death's Gambit: Afterlife | [Ultrawide Fix](DeathsGambitAfterlife-UltrawideFix) | 1.2.0 | GameMaker (x86) | [zip](https://github.com/Kejczo/Mods/releases/tag/DeathsGambitAfterlife-UltrawideFix-v1.2.0) |
-| Aeterna Noctis | [Ultrawide Fix](AeternaNoctis-UltrawideFix) | 1.0.1 | Unity (Mono) | [zip](https://github.com/Kejczo/Mods/releases/tag/AeternaNoctis-UltrawideFix-v1.0.1) |
-| Crypt Custodian | [Ultrawide Fix](CryptCustodian-UltrawideFix) | 1.0.0 | GameMaker (x64) | [zip](https://github.com/Kejczo/Mods/releases/tag/CryptCustodian-UltrawideFix-v1.0.0) |
-| Hyper Light Drifter | [Ultrawide Fix](HyperLightDrifter-UltrawideFix) | 1.0.0 | GameMaker (x64) | [zip](https://github.com/Kejczo/Mods/releases/tag/HyperLightDrifter-UltrawideFix-v1.0.0) |
-| Afterimage | [Difficulty Multipliers](Afterimage-DifficultyMultipliers) | 1.0.0 | Unreal Engine 4 | [zip](https://github.com/Kejczo/Mods/releases/tag/Afterimage-DifficultyMultipliers-v1.0.0) |
-| Well Dweller | [Narrow Rooms](WellDweller-NarrowRooms) (add-on for the SUWSF ultrawide fix) | 1.0.0 | GameMaker (x64) | [zip](https://github.com/Kejczo/Mods/releases/tag/WellDweller-NarrowRooms-v1.0.0) |
-| Pale Coins | [Ultrawide Fix](PaleCoins-UltrawideFix) | work in progress | GameMaker (x64) | - |
-| Phantom Blade Zero | [Emitter Trim](PhantomBladeZero-EmitterTrim) (UE4SS Lua, performance) | experimental | Unreal Engine 5 | - |
+| Game | Mod | Version | Download |
+|---|---|---|---|
+| Hyper Light Drifter | [Hyper Light Drifter Ultrawide Fix](https://github.com/Kejczo/hyper-light-drifter-ultrawide-fix) | 1.0.0 | [download](https://github.com/Kejczo/hyper-light-drifter-ultrawide-fix/releases/latest) |
+| Death's Gambit: Afterlife | [Death's Gambit: Afterlife Ultrawide Fix](https://github.com/Kejczo/deaths-gambit-afterlife-ultrawide-fix) | 1.2.0 | [download](https://github.com/Kejczo/deaths-gambit-afterlife-ultrawide-fix/releases/latest) |
+| Aeterna Noctis | [Aeterna Noctis Ultrawide Fix](https://github.com/Kejczo/aeterna-noctis-ultrawide-fix) | 1.0.1 | [download](https://github.com/Kejczo/aeterna-noctis-ultrawide-fix/releases/latest) |
+| Crypt Custodian | [Crypt Custodian Ultrawide Fix](https://github.com/Kejczo/crypt-custodian-ultrawide-fix) | 1.0.0 | [download](https://github.com/Kejczo/crypt-custodian-ultrawide-fix/releases/latest) |
+| Afterimage | [Afterimage Difficulty Mod (Damage Multipliers)](https://github.com/Kejczo/afterimage-difficulty-mod) | 1.0.0 | [download](https://github.com/Kejczo/afterimage-difficulty-mod/releases/latest) |
+| Well Dweller | [Well Dweller Ultrawide Narrow Rooms Fix](https://github.com/Kejczo/well-dweller-ultrawide-narrow-rooms-fix) | 1.0.0 | [download](https://github.com/Kejczo/well-dweller-ultrawide-narrow-rooms-fix/releases/latest) |
+| Pale Coins | [Pale Coins Ultrawide Fix](https://github.com/Kejczo/pale-coins-ultrawide-fix) | work in progress | - |
+| Phantom Blade Zero | [Phantom Blade Zero VFX FPS Fix (Emitter Trim)](https://github.com/Kejczo/phantom-blade-zero-vfx-fps-fix) | experimental | - |
 
-## Installing
+## How the ultrawide fixes work
 
-Download the zip from the mod's release, extract it into the game folder (in
-Steam: right-click the game > Manage > Browse local files) and read the mod's
-README for the in-game settings. The mods do not change game files or saves;
-to uninstall, delete the files you copied.
-
-Most mods are a proxy DLL (`version.dll` / `xinput1_3.dll`) that the game
-loads on start. Do not combine two mods that use the same DLL name. Some
-antivirus programs flag proxy DLLs by heuristics; the source code is here.
-
-## Building
-
-Each mod has a `build.bat` for Visual Studio 2022 Build Tools (C++ desktop
-workload; the Unity mod also uses the bundled C# compiler). Run it from the
-mod's folder; the output goes to `build\`.
+They make the game fill a 21:9 screen (e.g. 3440x1440) without stretching: the
+camera shows more of the world on the left and right (Hor+), effects cover the
+full width, the HUD can sit at the screen edges and menus stay in the centered
+16:9 area. They are small proxy DLLs that the game loads by itself; no game
+files or saves are changed, and on a 16:9 screen the game looks like the
+original.
 
 ## Bug reports
 
-Open an issue with a screenshot, your monitor resolution, the in-game
-resolution and the mod's log file from the game folder.
-
-## License
-
-[MIT](LICENSE). The mods contain no game files or assets.
+Open an issue in the mod's repository with a screenshot, your monitor
+resolution, the in-game resolution and the mod's log file from the game folder.
