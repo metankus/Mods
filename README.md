@@ -1,4 +1,4 @@
-# PC game mods by Kejczo
+# PC game mods by metankus
 
 Ultrawide fixes (21:9 / 32:9), a difficulty mod and performance fixes for PC
 games. Each mod has its own repository with the source code, a README with
@@ -6,14 +6,14 @@ installation steps and a download on its Releases page.
 
 | Game | Mod | Version | Download |
 |---|---|---|---|
-| Hyper Light Drifter | [Hyper Light Drifter Ultrawide Fix](https://github.com/Kejczo/hyper-light-drifter-ultrawide-fix) | 1.0.0 | [download](https://github.com/Kejczo/hyper-light-drifter-ultrawide-fix/releases/latest) |
-| Death's Gambit: Afterlife | [Death's Gambit: Afterlife Ultrawide Fix](https://github.com/Kejczo/deaths-gambit-afterlife-ultrawide-fix) | 1.2.0 | [download](https://github.com/Kejczo/deaths-gambit-afterlife-ultrawide-fix/releases/latest) |
-| Aeterna Noctis | [Aeterna Noctis Ultrawide Fix](https://github.com/Kejczo/aeterna-noctis-ultrawide-fix) | 1.0.1 | [download](https://github.com/Kejczo/aeterna-noctis-ultrawide-fix/releases/latest) |
-| Crypt Custodian | [Crypt Custodian Ultrawide Fix](https://github.com/Kejczo/crypt-custodian-ultrawide-fix) | 1.0.0 | [download](https://github.com/Kejczo/crypt-custodian-ultrawide-fix/releases/latest) |
-| Afterimage | [Afterimage Difficulty Mod (Damage Multipliers)](https://github.com/Kejczo/afterimage-difficulty-mod) | 1.0.0 | [download](https://github.com/Kejczo/afterimage-difficulty-mod/releases/latest) |
-| Well Dweller | [Well Dweller Ultrawide Narrow Rooms Fix](https://github.com/Kejczo/well-dweller-ultrawide-narrow-rooms-fix) | 1.0.0 | [download](https://github.com/Kejczo/well-dweller-ultrawide-narrow-rooms-fix/releases/latest) |
-| Pale Coins | [Pale Coins Ultrawide Fix](https://github.com/Kejczo/pale-coins-ultrawide-fix) | work in progress | - |
-| Phantom Blade Zero | [Phantom Blade Zero VFX FPS Fix (Emitter Trim)](https://github.com/Kejczo/phantom-blade-zero-vfx-fps-fix) | experimental | - |
+| Hyper Light Drifter | [Hyper Light Drifter Ultrawide Fix](https://github.com/metankus/hyper-light-drifter-ultrawide-fix) | 1.0.0 | [download](https://github.com/metankus/hyper-light-drifter-ultrawide-fix/releases/latest) |
+| Death's Gambit: Afterlife | [Death's Gambit: Afterlife Ultrawide Fix](https://github.com/metankus/deaths-gambit-afterlife-ultrawide-fix) | 1.2.0 | [download](https://github.com/metankus/deaths-gambit-afterlife-ultrawide-fix/releases/latest) |
+| Aeterna Noctis | [Aeterna Noctis Ultrawide Fix](https://github.com/metankus/aeterna-noctis-ultrawide-fix) | 1.0.1 | [download](https://github.com/metankus/aeterna-noctis-ultrawide-fix/releases/latest) |
+| Crypt Custodian | [Crypt Custodian Ultrawide Fix](https://github.com/metankus/crypt-custodian-ultrawide-fix) | 1.0.0 | [download](https://github.com/metankus/crypt-custodian-ultrawide-fix/releases/latest) |
+| Afterimage | [Afterimage Difficulty Mod (Damage Multipliers)](https://github.com/metankus/afterimage-difficulty-mod) | 1.0.0 | [download](https://github.com/metankus/afterimage-difficulty-mod/releases/latest) |
+| Well Dweller | [Well Dweller Ultrawide Narrow Rooms Fix](https://github.com/metankus/well-dweller-ultrawide-narrow-rooms-fix) | 1.0.0 | [download](https://github.com/metankus/well-dweller-ultrawide-narrow-rooms-fix/releases/latest) |
+| Pale Coins | [Pale Coins Ultrawide Fix](https://github.com/metankus/pale-coins-ultrawide-fix) | work in progress | - |
+| Phantom Blade Zero | [Phantom Blade Zero VFX FPS Fix (Emitter Trim)](https://github.com/metankus/phantom-blade-zero-vfx-fps-fix) | experimental | - |
 
 ## How the ultrawide fixes work
 
