@@ -6,7 +6,7 @@ installation steps and a download on its Releases page.
 
 | Game | Mod | Version | Download |
 |---|---|---|---|
-| Hyper Light Drifter | [Hyper Light Drifter Ultrawide Fix](https://github.com/metankus/hyper-light-drifter-ultrawide-fix) | 1.0.0 | [download](https://github.com/metankus/hyper-light-drifter-ultrawide-fix/releases/latest) |
+| Hyper Light Drifter | [Hyper Light Drifter Ultrawide Fix](https://github.com/metankus/hyper-light-drifter-ultrawide-fix) | 1.2.0 | [download](https://github.com/metankus/hyper-light-drifter-ultrawide-fix/releases/latest) |
 | Death's Gambit: Afterlife | [Death's Gambit: Afterlife Ultrawide Fix](https://github.com/metankus/deaths-gambit-afterlife-ultrawide-fix) | 1.2.0 | [download](https://github.com/metankus/deaths-gambit-afterlife-ultrawide-fix/releases/latest) |
 | Aeterna Noctis | [Aeterna Noctis Ultrawide Fix](https://github.com/metankus/aeterna-noctis-ultrawide-fix) | 1.0.1 | [download](https://github.com/metankus/aeterna-noctis-ultrawide-fix/releases/latest) |
 | Crypt Custodian | [Crypt Custodian Ultrawide Fix](https://github.com/metankus/crypt-custodian-ultrawide-fix) | 1.0.0 | [download](https://github.com/metankus/crypt-custodian-ultrawide-fix/releases/latest) |
