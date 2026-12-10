@@ -12,7 +12,7 @@ installation steps and a download on its Releases page.
 | Crypt Custodian | [Crypt Custodian Ultrawide Fix](https://github.com/metankus/crypt-custodian-ultrawide-fix) | 1.0.0 | [download](https://github.com/metankus/crypt-custodian-ultrawide-fix/releases/latest) |
 | Afterimage | [Afterimage Difficulty Mod (Damage Multipliers)](https://github.com/metankus/afterimage-difficulty-mod) | 1.0.0 | [download](https://github.com/metankus/afterimage-difficulty-mod/releases/latest) |
 | Well Dweller | [Well Dweller Ultrawide Narrow Rooms Fix](https://github.com/metankus/well-dweller-ultrawide-narrow-rooms-fix) | 1.0.0 | [download](https://github.com/metankus/well-dweller-ultrawide-narrow-rooms-fix/releases/latest) |
-| Pale Coins | [Pale Coins Ultrawide Fix](https://github.com/metankus/pale-coins-ultrawide-fix) | work in progress | - |
+| Pale Coins | [Pale Coins Ultrawide Fix](https://github.com/metankus/pale-coins-ultrawide-fix) | 1.0.0 | [download](https://github.com/metankus/pale-coins-ultrawide-fix/releases/latest) |
 | Phantom Blade Zero | [Phantom Blade Zero VFX FPS Fix (Emitter Trim)](https://github.com/metankus/phantom-blade-zero-vfx-fps-fix) | experimental | - |
 
 ## How the ultrawide fixes work
