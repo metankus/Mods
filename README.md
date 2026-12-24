@@ -15,7 +15,7 @@ installation steps and a download on its Releases page.
 | Well Dweller | [Well Dweller Ultrawide Narrow Rooms Fix](https://github.com/metankus/well-dweller-ultrawide-narrow-rooms-fix) | 1.0.0 | [download](https://github.com/metankus/well-dweller-ultrawide-narrow-rooms-fix/releases/latest) |
 | Pale Coins | [Pale Coins Ultrawide Fix](https://github.com/metankus/pale-coins-ultrawide-fix) | 1.0.0 | [download](https://github.com/metankus/pale-coins-ultrawide-fix/releases/latest) |
 | Fire in the Beastlands | [Fire in the Beastlands Ultrawide Fix](https://github.com/metankus/fire-in-the-beastlands-ultrawide-fix) | 1.0.0 | [download](https://github.com/metankus/fire-in-the-beastlands-ultrawide-fix/releases/latest) |
-| Lone Fungus | [Lone Fungus Ultrawide Fix](https://github.com/metankus/lone-fungus-ultrawide-fix) | 1.0.1 | [download](https://github.com/metankus/lone-fungus-ultrawide-fix/releases/latest) |
+| Lone Fungus | [Lone Fungus Ultrawide Fix](https://github.com/metankus/lone-fungus-ultrawide-fix) | 1.1.0 | [download](https://github.com/metankus/lone-fungus-ultrawide-fix/releases/latest) |
 | Rabi-Ribi | [Rabi-Ribi Ultrawide Fix](https://github.com/metankus/rabi-ribi-ultrawide-fix) | 1.0.2 | [download](https://github.com/metankus/rabi-ribi-ultrawide-fix/releases/latest) |
 | Phantom Blade Zero | [Phantom Blade Zero VFX FPS Fix (Emitter Trim)](https://github.com/metankus/phantom-blade-zero-vfx-fps-fix) | experimental | - |
 | Elden Ring Nightreign | [Elden Ring Nightreign Performance Fix (Experimental)](https://github.com/metankus/elden-ring-nightreign-performance-fix) | 0.1.1 (experimental, FPS effect not measured) | [download](https://github.com/metankus/elden-ring-nightreign-performance-fix/releases/latest) |
